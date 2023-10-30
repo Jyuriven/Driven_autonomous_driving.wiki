@@ -58,39 +58,6 @@ publisher 와 subscriber 의 일반적인 구조는 publisher 가 토픽을 발�
 2. perception 노드 콜백함수로 들어감.
 3. perception 노드 콜백함수 안에서 motion planning 함수들과 control 함수로 motion plan 객체 를 만들어 아두이노에 넘기려고 publish 함
 
-<재민이가 말하는 구조>
-
-1. 메인쓰레드에서 perception 노드가 넘겨준 지도를 subscriber 함.
-2. perception 노드 콜백함수로 들어감
-
-# 인용 : gps 용 큐를 만들어서 계속 받고
-
-—— 우리가 논의 한 재민이 의견의 난관 : 현재는 perception 노드 콜백함수 내부임. 여기서 어떻게 gps subscriber 를 할거냐 ?
-subscriber 는 원하는 타이밍에 가져다 쓰는게 아니라 주면 콜백함수로 받아서 사용하는것이기 때문 . ——
-
-## 이게 콜백으로 받는 구조가 아닐 수 있음 ? == 혹시 콜백함수로 받지 않고 섭스크라이버 데이터를 사용할수있는지를 물어본거임.
-
-1. motion planning 함수 motion plan 객체 gps 데이터를 control 함수의 인자로 사용해 motion plan 객체를 만들어 아두이노로 넘긴다
-
-<현재구조>
-
-1. 메인쓰레드에서 perception 노드가 넘겨준 지도를 subscriber 함.
-2. perception 노드 콜백함수로 들어감.
-3. perception 노드 콜백함수 안에서 motion planning 함수들과 control 함수로 motion plan 객체 를 만들어 아두이노에 넘기려고 publish 함
-
-<재민이가 말하는 구조>
-
-1. 메인쓰레드에서 perception 노드가 넘겨준 지도를 subscriber 함.
-2. perception 노드 콜백함수로 들어감
-
-`인용 : gps 용 큐를 만들어서 계속 받고`
-
-—— 우리가 논의 한 재민이 의견의 난관 : 현재는 perception 노드 콜백함수 내부임. 여기서 어떻게 gps subscriber 를 할거냐 ?
-subscriber 는 원하는 타이밍에 가져다 쓰는게 아니라 주면 콜백함수로 받아서 사용하는것이기 때문 . ——
-
-`이게 콜백으로 받는 구조가 아닐 수 있음 ? == 혹시 콜백함수로 받지 않고 섭스크라이버 데이터를 사용할수있는지를 물어본거임.`
-
-1. motion planning 함수 motion plan 객체 gps 데이터를 control 함수의 인자로 사용해 motion plan 객체를 만들어 아두이노로 넘긴다
 </aside>
 
 ### 결론 : 여러개의 센서에서 발행 한 토픽 메시지를 한개 노드에 가져와서 사용 가능하다 !
