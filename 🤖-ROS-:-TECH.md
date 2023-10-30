@@ -1,4 +1,4 @@
-# ROS package 의존성 추가
+# 🤖 ROS package 의존성 추가
 
 <aside>
 💻 패키지 생성할 때 의존성을 추가하여 설치가 가능하다.
@@ -24,7 +24,7 @@
 
 
 
-# ROS : publisher 의 메시지는 subscriber 가 사용하지 않으면 사라지나 ?
+#🤖 ROS : publisher 의 메시지는 subscriber 가 사용하지 않으면 사라지나 ?
 
 <aside>
 💻 **문제의식 : 발행 된 publisher 의 토픽은 subscriber 가 사용하지 않으면 사라지나 ?**
@@ -47,7 +47,7 @@ publisher 와 subscriber 의 일반적인 구조는 publisher 가 토픽을 발�
 
 
 
-# ROS : 한개의 노드에서 여러개 센서의 데이터를 받아 한번에 작업하려면 어떻게 해야할까 ?
+#🤖 ROS : 한개의 노드에서 여러개 센서의 데이터를 받아 한번에 작업하려면 어떻게 해야할까 ?
 
 <aside>
 💻 **문제의식 : subscriber 의 작동방식은 callback 함수를 사용하는구조인데, 다른 callback 함수 작동중에 내가 원하는 타이밍에 또다른 callback 함수를 실행시킬 수 있는걸까 ?**
